@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sourav Kumar
 
-<!--
-**77sauravkr/77sauravkr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer at Karios, Bengaluru. I work on cloud storage: SAN backends (iSCSI, Fibre Channel, NVMe/TCP, LINSTOR/DRBD, Ceph RBD) and the screens used to run them.
 
-Here are some ideas to get you started:
+**Stack:** Go, JavaScript, React, Node.js, Java, Python, C++, MongoDB, MySQL, Linux, KVM
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Projects**
+- [LocoMan](https://locoman-client.vercel.app): AI travel guide
+- [Auto Job Resume Tailor](https://github.com/77sauravkr/Resume_Tailor_Extension): Chrome extension that autofills job forms
+- [Drowsiness Detection](https://souravkrr.vercel.app/drowsiness): webcam alert in the browser
+- [Weather Dashboard](https://graphql-weather-ai-dashboard.vercel.app)
+
+500+ DSA problems solved. [Portfolio](https://souravkrr.vercel.app) · [LinkedIn](https://www.linkedin.com/in/souravkrr/) · [LeetCode](https://leetcode.com/u/0_saurav_/)
